@@ -24,6 +24,7 @@ namespace EmployeeManagement.API.Controllers
         [HttpPost]
         public IActionResult Add(Employee emp) { _service.Add(emp); return Ok(emp); }
 
+
         [HttpPut("{id}")]
         public IActionResult Update(int id, Employee emp) { emp.EmployeeId = id; _service.Update(emp); return Ok(emp); }
 
