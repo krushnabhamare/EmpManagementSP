@@ -15,8 +15,12 @@ namespace EmployeeManagement.API.Controllers
             _service = service;
         }
 
+        //comment
+
         [HttpGet]
         public IActionResult GetAll() => Ok(_service.GetAll());
+
+        //comment
 
         [HttpGet("{id}")]
         public IActionResult GetById(int id) => Ok(_service.GetById(id));
